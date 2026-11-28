@@ -38,8 +38,8 @@ inkscape output/tide.svg --export-filename=output/tide.png
 
 ## 从蓝闪蝶开始的材质练习
 
-![蓝闪蝶与暖赭凤蝶型习作](gallery/Butterfly-Wing-Studies.webp)
+[![蓝闪蝶与暖赭凤蝶的材质定稿，附蓝闪蝶翅室与翻卷翼缘的局部放大](gallery/Butterfly-Wing-Details.webp)](gallery/Butterfly-Wing-Details.webp)
 
-[蓝闪蝶透明 SVG](assets/blue-folds.svg) · [凤蝶型透明 SVG](assets/swallowtail.svg) · [翼缘与翅室放大图](gallery/Butterfly-Wing-Details.webp) · [《EXUVIA》玻璃标本整幅](gallery/EXUVIA-Morpho-helenor.webp)
+[蓝闪蝶透明 SVG](assets/blue-folds.svg) · [凤蝶型透明 SVG](assets/swallowtail.svg) · [《EXUVIA》玻璃标本整幅](gallery/EXUVIA-Morpho-helenor.webp)
 
 代码、说明和本仓库原创示例采用 [MIT License](LICENSE)。
