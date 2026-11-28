@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -200 320 430">
+  <path d="M33 30 Q73 42 99 57 Q129 71 150 80 Q179 89 207 99 Q193 99 177 94 Q161 90 145 87 Q114 75 92 62 Q58 42 33 30Z" fill="white" />
+  <path d="M6 13 Q90 47 171 119 Q99 70 6 13Z" fill="white" opacity="0.35" />
+</svg>

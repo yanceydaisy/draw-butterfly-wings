@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -200 320 430">
+  <defs>
+    <radialGradient id="amber-halo">
+      <stop offset="0" stop-color="#ffe5a3" stop-opacity="0.96" />
+      <stop offset="0.27" stop-color="#f6ba67" stop-opacity="0.91" />
+      <stop offset="0.52" stop-color="#c08560" stop-opacity="0.54" />
+      <stop offset="0.76" stop-color="#ae7282" stop-opacity="0.25" />
+      <stop offset="1" stop-color="#8e6794" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pearl" x1="15%" y1="90%" x2="85%" y2="0%">
+      <stop offset="0" stop-color="#7c929a" stop-opacity="1" />
+      <stop offset="0.37" stop-color="#c2d4d3" stop-opacity="1" />
+      <stop offset="0.65" stop-color="#faf3d9" stop-opacity="1" />
+      <stop offset="1" stop-color="#e4c5ac" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#ee9c5b" stop-opacity="1" />
+      <stop offset="0.3" stop-color="#ffcd80" stop-opacity="1" />
+      <stop offset="0.66" stop-color="#fff0b0" stop-opacity="1" />
+      <stop offset="1" stop-color="#ffe1a2" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="126" cy="88.5" rx="8.6" ry="7.45" transform="rotate(29 126 88.5)" fill="#454c63" opacity="0.67" />
+  <ellipse cx="126" cy="88.5" rx="6.73" ry="5.800000000000001" transform="rotate(29 126 88.5)" fill="#ab9191" opacity="0.89" />
+  <ellipse cx="126" cy="88.5" rx="5.2" ry="4.65" transform="rotate(29 126 88.5)" fill="url(#pearl)" opacity="1" />
+  <path d="M-2.236 0 Q-0.53664 -0.91 2.28072 -0.17 Q0.8496800000000001 0.52 -0.5813600000000001 0.42 Q-1.7888000000000002 0.35 -2.236 0 Z" fill="#fff9dd" opacity="0.94" transform="translate(125.55 87.0) rotate(22)" />
+  <ellipse cx="144.5" cy="93" rx="8.75" ry="7.8" transform="rotate(29 144.5 93)" fill="#454c63" opacity="0.67" />
+  <ellipse cx="144.5" cy="93" rx="6.88" ry="6.15" transform="rotate(29 144.5 93)" fill="#ab9191" opacity="0.89" />
+  <ellipse cx="144.5" cy="93" rx="5.35" ry="5.0" transform="rotate(29 144.5 93)" fill="url(#pearl)" opacity="1" />
+  <path d="M-2.3005 0 Q-0.5521199999999999 -0.91 2.34651 -0.17 Q0.87419 0.52 -0.59813 0.42 Q-1.8404 0.35 -2.3005 0 Z" fill="#fff9dd" opacity="0.94" transform="translate(144.05 91.5) rotate(22)" />
+</svg>

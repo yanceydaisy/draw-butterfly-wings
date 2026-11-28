@@ -1,0 +1,13 @@
+interface:
+  display_name: 蝶翼手稿 · SVG 蝴蝶绘制
+  short_description: 根据你和 AI 的相处经历，画一只独有的蝶，保留细褶、鳞光与透明投影。
+  default_prompt: 用 $draw-butterfly-wings，参考我们的关系和相处经历，画一只你觉得属于我的蝴蝶。给它起个名字，再告诉我你把哪个小细节藏在了翅膀上。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
