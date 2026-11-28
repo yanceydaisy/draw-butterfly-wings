@@ -318,7 +318,7 @@ def membrane_height(x,y,forewing):
     return 1 + camber + (folds+cross)*np.minimum(1,r/48)
 
 
-def shape_membrane(flat,forewing,left,flash, *, gleam_mask=None, gleam_rgb=(16,31,30)):
+def shape_membrane(flat,forewing,left,flash, *, gleam_mask=None, gleam_rgb=(16,31,30), height_scale=1.0):
     """Project a thin raised surface. Reuse its height for lighting and cast shadows."""
     scale = 3
     yy,xx = np.indices((flat.height,flat.width),dtype='f')
@@ -328,9 +328,9 @@ def shape_membrane(flat,forewing,left,flash, *, gleam_mask=None, gleam_rgb=(16,3
     x = px/squeeze
     y = py
     for _ in range(4):
-        z = membrane_height(x,y,forewing)
+        z = membrane_height(x,y,forewing) * height_scale
         y = py+.75*z
-    z = membrane_height(x,y,forewing)
+    z = membrane_height(x,y,forewing) * height_scale
     coordinates = [(y+200)*scale,(x+6)*scale]
     pixels = np.asarray(flat)
     alpha = ndimage.map_coordinates(pixels[:,:,3],coordinates,order=1)
