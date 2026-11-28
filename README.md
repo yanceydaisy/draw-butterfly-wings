@@ -8,6 +8,16 @@
 
 以 *Cithaerias aurorina* 为原型。淡褐色的脉间透出纸色，一小段银光随翅膜转折，玫瑰色鳞粉在后翅渐渐散开。[透明 SVG](gallery/Rouge-Letter.svg) · [标本、实拍与画法](references/clearwings.md)
 
+## 三只蝶的翼缘
+
+![天堂凤蝶、君主斑蝶和傲白蛱蝶的展翅图，依次显示蓝黑、橙黑和黑白三种翅面。](gallery/plates/three-wing-studies.webp)
+
+单只透明 SVG：[天堂凤蝶](gallery/Ulysses.svg) · [君主斑蝶](gallery/Monarch.svg) · [傲白蛱蝶](gallery/Emperor.svg)
+
+左、右两列取自同一处翼缘，放大比例相同。看天堂凤蝶的蓝鳞怎样散进黑边，君主斑蝶的白点旁怎样露出底色，再看傲白蛱蝶的细黑波纹和它外侧的一层白色鳞毛。
+
+[![三组翼缘细节，左列为前一版，右列为重绘后。](references/wing-margins.webp)](references/wing-margins.webp)
+
 ## 五份赠蝶
 
 下面的五段相处都是虚构的。点蝶名可以打开独立的透明 SVG。
@@ -47,10 +57,6 @@ inkscape output/rouge-letter.svg --export-width=1800 --export-filename=output/ro
 
 从[四份原创设计](examples/)或[《留灯》的设计](assets/leave-a-light/)开始，可以分别修改翅形、正反面的色纹、卷边与缺刻。局部 SVG 供改绘斑纹，程序将它们与鳞片一起投影，再把透明材质层嵌入最终的 SVG。[个性化出图说明](references/personal-output.md)
 
-## 最初的两份材质习作
-
-![定稿蓝闪蝶与暖赭凤蝶型习作。蓝闪蝶左后翅翻起，暖赭凤蝶后翅有细长尾突。](gallery/plates/wing-studies.webp)
-
-[蓝闪蝶透明 SVG](assets/blue-folds.svg) · [暖赭凤蝶型透明 SVG](assets/swallowtail.svg) · [《EXUVIA》玻璃标本整幅](gallery/EXUVIA-Morpho-helenor.webp)
+早期材质习作可供查阅。[蓝闪蝶透明 SVG](assets/blue-folds.svg) · [暖赭凤蝶型透明 SVG](assets/swallowtail.svg) · [《EXUVIA》玻璃标本整幅](gallery/EXUVIA-Morpho-helenor.webp)
 
 代码、说明和本仓库原创示例采用 [MIT License](LICENSE)。
